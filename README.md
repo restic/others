@@ -132,4 +132,5 @@ List of wrappers or helper tools:
   borg,bup,duplicity,dsync,rdiff-backup,restic([WIP](https://0xacab.org/riseuplabs/backupninja/merge_requests/2)),rsnapshot,rsync,tar
 - [deja-dup](https://wiki.gnome.org/Apps/DejaDup) review,duplicity
 - [duply](https://duply.net/wiki/index.php/Main_Page) review,duplicity
+- [rclone](https://rclone.org/commands/rclone_serve_restic) golang,restic,api,gpg,authenticated,compression,encrypted,ssh,webdav,gcs,s3,filesystem
 - [runrestic](https://github.com/sinnwerkstatt/runrestic) python,restic
