@@ -126,6 +126,7 @@ The following list is sorted alphabetically:
  * [zVault](https://github.com/dswd/zvault) incremental,dedup,encrypted,compression,rust,unmaintained
 
 List of wrappers or helper tools:
+- [backrest](https://github.com/garethgeorge/backrest) golang, restic
 - [autorestic](https://autorestic.vercel.app/) golang,restic
 - [borgmatic](https://torsion.org/borgmatic/) review,borg
 - [backupninja](https://0xacab.org/liberate/backupninja)
